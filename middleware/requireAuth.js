@@ -1,5 +1,5 @@
-const { verifyAccessToken } = require('../lib/tokens');
-const { AuthError } = require('../services/authService');
+import { verifyAccessToken } from '../lib/tokens.js';
+import { AuthError } from '../services/authService.js';
 
 function requireAuth(req, res, next) {
   const header = req.get('authorization') || '';
@@ -18,4 +18,4 @@ function requireAuth(req, res, next) {
   }
 }
 
-module.exports = requireAuth;
+export default requireAuth;

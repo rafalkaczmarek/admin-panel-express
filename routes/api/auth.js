@@ -1,6 +1,6 @@
-const express = require('express');
+import express from 'express';
 
-const authService = require('../../services/authService');
+import * as authService from '../../services/authService.js';
 
 const router = express.Router();
 
@@ -72,4 +72,4 @@ router.post('/logout', async (req, res, next) => {
   }
 });
 
-module.exports = router;
+export default router;

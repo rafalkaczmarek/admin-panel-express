@@ -1,4 +1,4 @@
-const { AuthError } = require('../services/authService');
+import { AuthError } from '../services/authService.js';
 
 function apiNotFound(req, res) {
   res.status(404).json({ code: 'NOT_FOUND', message: 'Resource not found.' });
@@ -23,7 +23,4 @@ function apiErrorHandler(err, req, res, next) {
   });
 }
 
-module.exports = {
-  apiNotFound,
-  apiErrorHandler,
-};
+export { apiNotFound, apiErrorHandler };

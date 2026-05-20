@@ -1,7 +1,7 @@
-const express = require('express');
+import express from 'express';
 
-const authRouter = require('./auth');
-const { apiNotFound, apiErrorHandler } = require('../../middleware/apiError');
+import authRouter from './auth.js';
+import { apiNotFound, apiErrorHandler } from '../../middleware/apiError.js';
 
 const router = express.Router();
 
@@ -10,4 +10,4 @@ router.use('/auth', authRouter);
 router.use(apiNotFound);
 router.use(apiErrorHandler);
 
-module.exports = router;
+export default router;

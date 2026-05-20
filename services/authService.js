@@ -1,11 +1,11 @@
-const prisma = require('../lib/prisma');
-const { verifyPassword } = require('../lib/passwords');
-const {
+import prisma from '../lib/prisma.js';
+import { verifyPassword } from '../lib/passwords.js';
+import {
   signAccessToken,
   generateRefreshToken,
   hashRefreshToken,
   refreshExpiry,
-} = require('../lib/tokens');
+} from '../lib/tokens.js';
 
 class AuthError extends Error {
   constructor(status, code, message) {
@@ -90,9 +90,4 @@ async function logout(rawRefreshToken) {
     .catch(() => undefined);
 }
 
-module.exports = {
-  AuthError,
-  login,
-  refresh,
-  logout,
-};
+export { AuthError, login, refresh, logout };

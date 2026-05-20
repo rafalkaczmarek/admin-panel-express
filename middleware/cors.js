@@ -1,4 +1,4 @@
-const cors = require('cors');
+import cors from 'cors';
 
 const DEFAULT_ORIGIN = 'http://localhost:4200';
 
@@ -11,4 +11,4 @@ function corsMiddleware() {
   });
 }
 
-module.exports = corsMiddleware;
+export default corsMiddleware;

@@ -110,7 +110,7 @@ For full integration tests against a real PostgreSQL (recommended for CI), point
 ```text
 .
 ├── app.js              # Express setup, mounts /api before the Jade routes
-├── bin/www             # Server entry point (defaults to PORT=4000)
+├── bin/www.js          # Server entry point (defaults to PORT=4000)
 ├── lib/
 │   ├── prisma.js       # Prisma singleton with a test-only override hook
 │   ├── tokens.js       # Access/refresh token helpers

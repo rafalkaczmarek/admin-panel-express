@@ -2,9 +2,10 @@
   "name": "admin-panel-express",
   "version": "0.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "start": "node ./bin/www",
-    "dev": "node --watch ./bin/www",
+    "start": "node ./bin/www.js",
+    "dev": "node --watch ./bin/www.js",
     "test": "vitest run",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
